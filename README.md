@@ -1,3 +1,2 @@
 # tutoriasversion3Sarango
-proyecto utp
-fianl de ciclo o mi fin
+final de ciclo o mi fin
